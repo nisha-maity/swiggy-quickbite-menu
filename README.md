@@ -17,19 +17,19 @@ The application is developed using Flutter and Dart, with Firebase Authenticatio
 ## 📸 Screenshots
 
 ### Home Screen
-![Home Screen](screenshots/home.jpg)
+![Home Screen](screenshots/home.jpeg)
 
 ### Restaurant Listings
-![Restaurant Listings](screenshots/home-restaurants.jpg)
+![Restaurant Listings](screenshots/home-restaurants.jpeg)
 
 ### Restaurant Menu
-![Restaurant Menu](screenshots/menu.jpg)
+![Restaurant Menu](screenshots/menu.jpeg)
 
 ### Cart Screen
-![Cart Screen](screenshots/cart.jpg)
+![Cart Screen](screenshots/cart.jpeg)
 
 ### Favourites Screen
-![Favourites Screen](screenshots/favourites.jpg)
+![Favourites Screen](screenshots/favourites.jpeg)
 
 ## ✨ Features
 
