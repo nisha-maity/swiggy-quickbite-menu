@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "286390403284",
+    "project_id": "swiggy-quickbite",
+    "storage_bucket": "swiggy-quickbite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286390403284:android:b8ad1591235b0702f7fb41",
+        "android_client_info": {
+          "package_name": "com.example.swiggy_quickbite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaxng4HlruzvN_48xc0F35gLmUSaj30nU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

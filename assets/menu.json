@@ -1,0 +1,697 @@
+
+{
+  "restaurants": [
+    {
+      "id": "r1",
+      "name": "Burger Junction",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600",
+      "cuisines": ["Burgers", "Fast Food"],
+      "rating": 4.5,
+      "deliveryTime": 25,
+      "deliveryFee": 20
+    },
+    {
+      "id": "r2",
+      "name": "Pizza Palace",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600",
+      "cuisines": ["Pizza", "Italian"],
+      "rating": 4.3,
+      "deliveryTime": 30,
+      "deliveryFee": 20
+    },
+    {
+      "id": "r3",
+      "name": "Spice Garden",
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600",
+      "cuisines": ["North Indian", "Indian"],
+      "rating": 4.2,
+      "deliveryTime": 35,
+      "deliveryFee": 40
+    },
+    {
+      "id": "r4",
+      "name": "Wok Express",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600",
+      "cuisines": ["Chinese", "Asian"],
+      "rating": 3.8,
+      "deliveryTime": 28,
+      "deliveryFee": 20
+    },
+    {
+      "id": "r5",
+      "name": "South Spice",
+      "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600",
+      "cuisines": ["South Indian", "Breakfast"],
+      "rating": 4.6,
+      "deliveryTime": 22,
+      "deliveryFee": 20
+    },
+    {
+      "id": "r6",
+      "name": "Rolls & Wraps",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=600",
+      "cuisines": ["Rolls", "Street Food"],
+      "rating": 4.1,
+      "deliveryTime": 27,
+      "deliveryFee": 40
+    },
+    {
+      "id": "r7",
+      "name": "Sweet Treats",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600",
+      "cuisines": ["Desserts", "Bakery"],
+      "rating": 4.7,
+      "deliveryTime": 20,
+      "deliveryFee": 20
+    },
+    {
+      "id": "r8",
+      "name": "Healthy Bowl Co.",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600",
+      "cuisines": ["Healthy Food", "Salads"],
+      "rating": 4.5,
+      "deliveryTime": 24,
+      "deliveryFee": 20
+    },
+    {
+      "id": "r9",
+      "name": "Biryani House",
+      "image": "https://www.sultansmandi.com/photography/madfon-chicken.jpg",
+      "cuisines": ["Biryani", "Mughlai"],
+      "rating": 4.6,
+      "deliveryTime": 32,
+      "deliveryFee": 20
+    },
+    {
+      "id": "r10",
+      "name": "Cafe Corner",
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600",
+      "cuisines": ["Cafe", "Sandwiches"],
+      "rating": 3.9,
+      "deliveryTime": 25,
+      "deliveryFee": 20
+    }
+  ],
+  "dishes": [
+    {
+      "id": "d1",
+      "restaurantId": "r1",
+      "name": "Classic Veg Burger",
+      "description": "Crispy vegetable patty with fresh lettuce and cheese.",
+      "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600",
+      "price": 149,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d2",
+      "restaurantId": "r1",
+      "name": "Crispy Chicken Burger",
+      "description": "Juicy crispy chicken patty with a creamy sauce.",
+      "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=600",
+      "price": 189,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d3",
+      "restaurantId": "r1",
+      "name": "French Fries",
+      "description": "Golden crispy salted potato fries.",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600",
+      "price": 99,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d10",
+      "restaurantId": "r1",
+      "name": "Cheese Burger",
+      "description": "Grilled burger with melted cheese and fresh vegetables.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600",
+      "price": 179,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d11",
+      "restaurantId": "r1",
+      "name": "Double Chicken Burger",
+      "description": "Two juicy chicken patties layered with signature sauce.",
+      "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=600",
+      "price": 249,
+      "isVeg": false,
+      "isBestseller": false
+    },
+    {
+      "id": "d12",
+      "restaurantId": "r1",
+      "name": "Peri Peri Fries",
+      "description": "Crispy fries tossed in spicy peri peri seasoning.",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600",
+      "price": 129,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d4",
+      "restaurantId": "r2",
+      "name": "Margherita Pizza",
+      "description": "Classic pizza topped with mozzarella and basil.",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600",
+      "price": 199,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d5",
+      "restaurantId": "r2",
+      "name": "Farmhouse Pizza",
+      "description": "Loaded with fresh vegetables and mozzarella.",
+      "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600",
+      "price": 279,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d6",
+      "restaurantId": "r2",
+      "name": "Garlic Bread",
+      "description": "Toasted bread with garlic butter and herbs.",
+      "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/garlic_bread.jpg",
+      "price": 119,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d13",
+      "restaurantId": "r2",
+      "name": "Paneer Tikka Pizza",
+      "description": "Pizza topped with spicy paneer tikka and onions.",
+      "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600",
+      "price": 299,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d14",
+      "restaurantId": "r2",
+      "name": "Farm Fresh Pizza",
+      "description": "A combination of capsicum, tomato and corn.",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600",
+      "price": 259,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d15",
+      "restaurantId": "r2",
+      "name": "Cheese Garlic Bread",
+      "description": "Toasted garlic bread topped with melted cheese.",
+      "image": "https://images.unsplash.com/photo-1751199592465-f142293a8cc6?w=600",
+      "price": 149,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d7",
+      "restaurantId": "r3",
+      "name": "Paneer Butter Masala",
+      "description": "Soft paneer cubes in a rich buttery tomato gravy.",
+      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600",
+      "price": 249,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d8",
+      "restaurantId": "r3",
+      "name": "Chicken Biryani",
+      "description": "Aromatic basmati rice cooked with spiced chicken.",
+      "image": "https://www.sultansmandi.com/photography/madfon-chicken.jpg",
+      "price": 299,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d9",
+      "restaurantId": "r3",
+      "name": "Butter Naan",
+      "description": "Soft Indian bread brushed with butter.",
+      "image": "https://www.sultansmandi.com/photography/menu-butter-naan.jpg",
+      "price": 49,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d16",
+      "restaurantId": "r3",
+      "name": "Dal Makhani",
+      "description": "Slow-cooked black lentils in a creamy buttery gravy.",
+      "image": "https://www.lavsbiryani.in/images/real-dal-makhani.webp",
+      "price": 199,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d17",
+      "restaurantId": "r3",
+      "name": "Veg Biryani",
+      "description": "Fragrant basmati rice cooked with vegetables and spices.",
+      "image": "https://biryanikatha.com/assets/gallery/veg-dum-biryani.webp",
+      "price": 219,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d18",
+      "restaurantId": "r3",
+      "name": "Tandoori Roti",
+      "description": "Traditional whole wheat flatbread baked in a tandoor.",
+      "image": "https://img.clevup.in/301880/Tandoori-Roti-500x500-1739306615425.jpeg?format=webp&width=600",
+      "price": 35,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d19",
+      "restaurantId": "r4",
+      "name": "Veg Hakka Noodles",
+      "description": "Stir-fried noodles tossed with crunchy vegetables.",
+      "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=600",
+      "price": 169,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d20",
+      "restaurantId": "r4",
+      "name": "Chicken Hakka Noodles",
+      "description": "Hakka noodles tossed with chicken and Asian sauces.",
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600",
+      "price": 199,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d21",
+      "restaurantId": "r4",
+      "name": "Veg Manchurian",
+      "description": "Crispy vegetable balls coated in tangy Manchurian sauce.",
+      "image": "https://images.pexels.com/photos/28674530/pexels-photo-28674530.jpeg",
+      "price": 149,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d22",
+      "restaurantId": "r4",
+      "name": "Chicken Fried Rice",
+      "description": "Wok-fried rice with chicken, vegetables and seasoning.",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600",
+      "price": 189,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d23",
+      "restaurantId": "r4",
+      "name": "Spring Rolls",
+      "description": "Crispy rolls filled with seasoned vegetables.",
+      "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/vegetable_loempia.jpg",
+      "price": 129,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d24",
+      "restaurantId": "r4",
+      "name": "Chilli Chicken",
+      "description": "Chicken pieces tossed in spicy Indo-Chinese sauce.",
+      "image": "https://static.toiimg.com/photo/74227343.cms",
+      "price": 229,
+      "isVeg": false,
+      "isBestseller": false
+    },
+    {
+      "id": "d25",
+      "restaurantId": "r5",
+      "name": "Masala Dosa",
+      "description": "Crispy dosa filled with spiced potato masala.",
+      "image": "https://154630363.cdn6.editmysite.com/uploads/1/5/4/6/154630363/XSWPR3Z73RCKZWWDDDQCERAH.png",
+      "price": 129,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d26",
+      "restaurantId": "r5",
+      "name": "Idli Sambar",
+      "description": "Soft steamed idlis served with sambar and chutney.",
+      "image": "https://b.zmtcdn.com/data/pictures/2/54062/178868ebfef0a9544b117c7fb10e7d3a.jpg",
+      "price": 89,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d27",
+      "restaurantId": "r5",
+      "name": "Medu Vada",
+      "description": "Crispy lentil doughnuts served with coconut chutney.",
+      "image": "https://b.zmtcdn.com/data/dish_photos/b2e/0607da4896ce46f24e11392bb068bb2e.jpg",
+      "price": 99,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d28",
+      "restaurantId": "r5",
+      "name": "Plain Dosa",
+      "description": "Golden crispy fermented rice and lentil crepe.",
+      "image": "https://static.wixstatic.com/media/ec36cd_7971b6e4ea464d6f8797f9a1e80b2905~mv2.jpg",
+      "price": 99,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d29",
+      "restaurantId": "r5",
+      "name": "Onion Uttapam",
+      "description": "Thick savoury pancake topped with onions and herbs.",
+      "image": "https://www.madhuramtiffins.com/Onion-Utappam.png",
+      "price": 119,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d30",
+      "restaurantId": "r5",
+      "name": "Filter Coffee",
+      "description": "Traditional South Indian filter coffee with milk.",
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600",
+      "price": 49,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d31",
+      "restaurantId": "r6",
+      "name": "Paneer Kathi Roll",
+      "description": "Soft flatbread wrapped around spicy paneer filling.",
+      "image": "https://spicecravings.com/wp-content/uploads/2020/12/Paneer-kathi-Roll-Featured-1.jpg",
+      "price": 159,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d32",
+      "restaurantId": "r6",
+      "name": "Chicken Kathi Roll",
+      "description": "Juicy chicken filling wrapped in a flaky flatbread.",
+      "image": "https://spicecravings.com/wp-content/uploads/2020/12/Chicken-Kathi-Roll-Featured-1.jpg",
+      "price": 179,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d33",
+      "restaurantId": "r6",
+      "name": "Veg Frankie",
+      "description": "Spiced vegetable filling wrapped with chutney.",
+      "image": "https://cdn.uengage.io/uploads/57461/image-554331-1739615641.jpeg",
+      "price": 119,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d34",
+      "restaurantId": "r6",
+      "name": "Egg Roll",
+      "description": "Flatbread roll filled with egg and fresh onions.",
+      "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_300%2Ch_300%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2025/11/17/77e68bc2-568e-4ae9-a46b-73c154e37492_67ad52a0-17a0-4589-b27e-e999b1e33c75.jpg",
+      "price": 139,
+      "isVeg": false,
+      "isBestseller": false
+    },
+    {
+      "id": "d35",
+      "restaurantId": "r6",
+      "name": "Cheese Corn Wrap",
+      "description": "Creamy corn and melted cheese in a soft wrap.",
+      "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_240%2Ch_240/FOOD_CATALOG/IMAGES/CMS/2025/4/21/efa81ecd-c0f0-4272-bb11-1e9e3d7234ae_47323cc6-ba3d-4b59-8b53-af1af1da846b.jpeg",
+      "price": 149,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d36",
+      "restaurantId": "r6",
+      "name": "Spicy Chicken Wrap",
+      "description": "Grilled chicken with spicy sauce and crunchy vegetables.",
+      "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/peri_peri_chicken_wrap.jpg",
+      "price": 199,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d37",
+      "restaurantId": "r7",
+      "name": "Chocolate Brownie",
+      "description": "Rich chocolate brownie with a soft fudgy centre.",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600",
+      "price": 119,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d38",
+      "restaurantId": "r7",
+      "name": "Vanilla Ice Cream",
+      "description": "Smooth and creamy classic vanilla ice cream.",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600",
+      "price": 99,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d39",
+      "restaurantId": "r7",
+      "name": "Chocolate Cake",
+      "description": "Moist chocolate cake layered with chocolate frosting.",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600",
+      "price": 149,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d40",
+      "restaurantId": "r7",
+      "name": "Strawberry Cheesecake",
+      "description": "Creamy cheesecake topped with strawberry sauce.",
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600",
+      "price": 179,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d41",
+      "restaurantId": "r7",
+      "name": "Chocolate Donut",
+      "description": "Soft glazed donut topped with chocolate.",
+      "image": "https://images.unsplash.com/photo-1740872569638-0bacd19ed6bc?w=600",
+      "price": 79,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d42",
+      "restaurantId": "r7",
+      "name": "Choco Chip Cookie",
+      "description": "Freshly baked cookie loaded with chocolate chips.",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600",
+      "price": 69,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d43",
+      "restaurantId": "r8",
+      "name": "Classic Veg Salad",
+      "description": "Fresh lettuce, cucumber, tomatoes and seasonal vegetables.",
+      "image": "https://images.unsplash.com/photo-1574926054530-540288c8e678?w=600",
+      "price": 149,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d44",
+      "restaurantId": "r8",
+      "name": "Paneer Protein Bowl",
+      "description": "Grilled paneer served with rice and fresh vegetables.",
+      "image": "https://phoranmasala.com/cdn/shop/articles/high-protein-paneer-everything-bowls-are-gen-zs-new-obsession.png?v=1775931628",
+      "price": 219,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d45",
+      "restaurantId": "r8",
+      "name": "Grilled Chicken Bowl",
+      "description": "Grilled chicken with rice and crunchy greens.",
+      "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/grilled_chicken_rice_bowl.jpg",
+      "price": 249,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d46",
+      "restaurantId": "r8",
+      "name": "Quinoa Veg Bowl",
+      "description": "Nutritious quinoa with roasted vegetables and herbs.",
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=600",
+      "price": 199,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d47",
+      "restaurantId": "r8",
+      "name": "Fruit Yogurt Bowl",
+      "description": "Creamy yogurt topped with fresh seasonal fruits.",
+      "image": "https://images.unsplash.com/photo-1498507297833-5373e346b4e0?w=600",
+      "price": 139,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d48",
+      "restaurantId": "r8",
+      "name": "Chickpea Salad Bowl",
+      "description": "Protein-rich chickpeas mixed with vegetables and herbs.",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600",
+      "price": 169,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d49",
+      "restaurantId": "r9",
+      "name": "Chicken Dum Biryani",
+      "description": "Fragrant basmati rice layered with spiced chicken and herbs.",
+      "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/RX_THUMBNAIL/IMAGES/VENDOR/2026/2/13/1b232644-0c62-46d6-8d74-d2e1431ee9b3_1327232.jpg",
+      "price": 299,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d50",
+      "restaurantId": "r9",
+      "name": "Veg Dum Biryani",
+      "description": "Aromatic rice cooked with vegetables and traditional spices.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vegetablebiryani.jpg",
+      "price": 229,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d51",
+      "restaurantId": "r9",
+      "name": "Paneer Biryani",
+      "description": "Basmati rice cooked with paneer and aromatic masala.",
+      "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_300%2Ch_300%2Ce_grayscale%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2025/7/9/f9a66278-f8af-41d0-87bc-e3410a4f1c81_e31edec4-30c0-41fc-a019-8f1d1bc979ba.jpeg",
+      "price": 249,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d52",
+      "restaurantId": "r9",
+      "name": "Chicken 65",
+      "description": "Spicy fried chicken bites tossed with curry leaves.",
+      "image": "https://onestophalal.com/cdn/shop/articles/chicken_65_recipe_800x.jpg?v=1728185058",
+      "price": 219,
+      "isVeg": false,
+      "isBestseller": true
+    },
+    {
+      "id": "d53",
+      "restaurantId": "r9",
+      "name": "Boiled Egg Masala",
+      "description": "Boiled eggs cooked in a rich onion tomato gravy.",
+      "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_300%2Ch_300%2Ce_grayscale%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2024/9/10/23da3ec2-c50c-4060-919e-22b49b9078e8_4330f2de-11c4-475e-96fc-6f460da022ce.png",
+      "price": 149,
+      "isVeg": false,
+      "isBestseller": false
+    },
+    {
+      "id": "d54",
+      "restaurantId": "r9",
+      "name": "Raita",
+      "description": "Refreshing yogurt mixed with cucumber and mild spices.",
+      "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/one_serving_cucumber_raita.jpg",
+      "price": 49,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d55",
+      "restaurantId": "r10",
+      "name": "Cappuccino",
+      "description": "Espresso blended with steamed milk and creamy foam.",
+      "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?w=600",
+      "price": 129,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d56",
+      "restaurantId": "r10",
+      "name": "Cold Coffee",
+      "description": "Chilled coffee blended with milk and ice cream.",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600",
+      "price": 149,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d57",
+      "restaurantId": "r10",
+      "name": "Veg Grilled Sandwich",
+      "description": "Grilled sandwich stuffed with vegetables and cheese.",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600",
+      "price": 139,
+      "isVeg": true,
+      "isBestseller": true
+    },
+    {
+      "id": "d58",
+      "restaurantId": "r10",
+      "name": "Chicken Sandwich",
+      "description": "Toasted sandwich filled with seasoned chicken.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken_Sandwich_%28Unsplash%29.jpg",
+      "price": 179,
+      "isVeg": false,
+      "isBestseller": false
+    },
+    {
+      "id": "d59",
+      "restaurantId": "r10",
+      "name": "Chocolate Muffin",
+      "description": "Soft chocolate muffin with rich chocolate chips.",
+      "image": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=600",
+      "price": 89,
+      "isVeg": true,
+      "isBestseller": false
+    },
+    {
+      "id": "d60",
+      "restaurantId": "r10",
+      "name": "Veg Cheese Wrap",
+      "description": "Fresh vegetables and melted cheese wrapped in a soft tortilla.",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=600",
+      "price": 159,
+      "isVeg": true,
+      "isBestseller": false
+    }
+  ]
+}

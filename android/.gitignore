@@ -1,0 +1,16 @@
+# Gradle generated files
+/.gradle
+/captures/
+/local.properties
+.cxx/
+
+# Generated Flutter files
+GeneratedPluginRegistrant.java
+
+# Never commit signing credentials
+key.properties
+**/*.keystore
+**/*.jks
+
+# Generated build reports
+/build/
