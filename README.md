@@ -211,11 +211,13 @@ To Pay = Item Total + Delivery Fee + GST
 
 Watch the complete demonstration of the Swiggy QuickBite application, showcasing authentication, restaurant browsing, search and filters, menu exploration, cart management, billing calculations, favourites and profile functionality.
 
-**[▶ Watch Swiggy QuickBite – App Demonstration](https://youtu.be/BFuZ7YnwTq8)**
+**[▶ Watch Swiggy QuickBite – App Demonstration](https://youtu.be/2dabzh2MeDA)**
 
-## 📦 APK Download
+## Download APK
 
-[Add your GitHub Release APK link here, if available.]
+Download the latest Android release of Swiggy QuickBite.
+
+**[⬇ Download Swiggy QuickBite v1.0.0](https://github.com/nisha-maity/swiggy-quickbite-menu/releases/tag/v1.0.0)**
 
 ## 👩‍💻 Developed By
 
