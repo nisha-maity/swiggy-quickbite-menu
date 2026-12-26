@@ -207,21 +207,11 @@ To Pay = Item Total + Delivery Fee + GST
 - Restaurant and menu information is currently provided through the application's configured menu data.
 - The application is a project implementation and does not currently integrate a real restaurant payment gateway or live food delivery service.
 
-## 🎥 Screen Recording
+## Screen Recording
 
-**QuickBite Application Demo:**
+Watch the complete demonstration of the Swiggy QuickBite application, showcasing authentication, restaurant browsing, search and filters, menu exploration, cart management, billing calculations, favourites and profile functionality.
 
-[Add your YouTube Unlisted / Google Drive / GitHub recording link here]
-
-The demonstration should cover:
-- Login and registration.
-- Home screen and restaurant browsing.
-- Search and filters.
-- Restaurant menu and dish details.
-- Adding and managing cart items.
-- Replace cart confirmation.
-- Favourites.
-- Cart and favourites persistence after restarting the application.
+**[▶ Watch Swiggy QuickBite – App Demonstration](https://youtu.be/BFuZ7YnwTq8)**
 
 ## 📦 APK Download
 
